@@ -1,6 +1,72 @@
 
-# Electronic
-* ESP32-C3 Mini with an Antenna Socket and Wifi Antenna. 3.65 Euro
+# ESP32 Board Selection
+* TENSTAR ESP32-C3 Supermini
+  * Pro
+    * Cost 2-3 Euro, may cheaper for wholesale
+  * Con
+    * No Antenna Connector
+    * Power LED can't be off. consume energy
+* TENSTAR ESP32-C3 SuperMini Plus
+  * Pro
+    * Cost little over 3 Euro, may cheaper for wholesale
+    * Antenna Connector is available
+  * Con
+     * TBD
+* XIAO ESP32-C3
+  * Pro
+    * Well documented
+    * No Power LED
+    * Antenna Connector is available
+    * chips are good cased, will less difficult to soler
+    * Deep sleep power consumption is about 43μA
+    * Lithium Battery Charge management Chip include
+  * Cons
+* XIAO ESP32-C6
+  * Pro
+    * Wifi
+    * deep sleep mode with consumption as low as 15 μA,
+    * Lithium Battery Charge management Chip include
+    * Antenna Connector is available
+    * Support Wifi-6
+  * Con
+    * 
+* XIAO ESP-S3
+  * Pro
+    * Antenna Connector is available
+    * Lithium Battery Charge management Chip include
+  * Con
+* XIAO ESP32-S3 Plus
+  * Pro
+    * Dual Core
+    * 8MB Flash
+    * Antenna Connector is available
+    * Lithium Battery Charge management Chip include
+  * Con
+    * 3.8V/69 μA
+* Waveshare ESP32-C3-Zero
+  * Pro
+  * Con
+    * No Antenna Connector
+* ESP32-S3
+  * Pro
+    * Touch IO 
+    * Powerful CPU
+* Xiao Board comparison https://wiki.seeedstudio.com/xiao_esp32c6_getting_started/
+* Good Display ESP32-L
+  * Pro
+    * Include Display Hat
+    * No need to solder
+    * Dual Core
+  * Con
+    * Costs 15.5 Euro
+    * It has Power led
+  * Unkown
+    * ESP32-L is not specified in Espressif. Which ESP32 Chip is in?
+    * Power consumtion
+
+It seems Xiao ESP32-C6 Board is the best for the project. use less energy. has wifi antenna socket and battery charging feature. the Power LED gets off. Power LED can be used for Battery Charging Indicator. Con. Losing Potential of touch reset Button implementation.
+
+# Rest Electronic
 * Battery
   * 3.7V Li-Po. 5000 mAh 7 - 10 Euro
   * 18650 3.7 Li-ion. 1500 mAh - 3300mAh?? About 2 - 3 Euro 
