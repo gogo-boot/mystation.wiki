@@ -64,7 +64,7 @@
     * ESP32-L is not specified in Espressif. Which ESP32 Chip is in?
     * Power consumtion
 
-It seems Xiao ESP32-C6 Board is the best for the project. use less energy. has wifi antenna socket and battery charging feature. the Power LED gets off. Power LED can be used for Battery Charging Indicator. Con. Losing Potential of touch reset Button implementation.
+It seems Xiao ESP32-C6 Board is the best for the project. use less energy. has wifi antenna socket and battery charging feature. the Power LED gets off. Power LED can be used for Battery Charging Indicator.
 
 # Rest Electronic
 * Battery
