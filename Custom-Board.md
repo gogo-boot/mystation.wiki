@@ -21,5 +21,9 @@ how much the custom board design and purchase would cost?
 - connect Display to Display Hat
 - connect JST-PH 2.0mm Battery Socket
 
+# Known ESP32 Boards
+- Xiao
+- Adafruit 
+- SparkFun
 
 
