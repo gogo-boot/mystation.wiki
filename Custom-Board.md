@@ -10,6 +10,9 @@ I am thinking about making a custom board, which extends
 - Soldered Display Hat Connector
 - Battery Voltage Check in PCB with resister ex.(https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/#check-the-battery-voltage)
 - battery Charing with ETA4054S2F is charging 4.2V. can it be modified to charge max 3.65V and fit to LiFePo4 Battery?
+  - Nominal Voltage: 3.2V
+  - Full Charge Voltage: 3.65V
+  - Discharge Voltage Range: 2.5V to 3.6V
 
 how much the custom board design and purchase would cost?  
 
